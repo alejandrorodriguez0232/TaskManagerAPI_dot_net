@@ -1,0 +1,21 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+    "SqliteConnectionString": "Data Source=taskmanager.db",
+    "ServiceBusConnectionString": "UseDevelopment=true",
+    "AzureWebJobsSecretStorageType": "files",
+    "AzureWebJobsDisableHomepage": "true",
+    "AzureWebJobsDashboard": "",
+    "AzureWebJobsStorage__accountName": "devstoreaccount1",
+    "AzureWebJobsStorage__accountKey": "Eby8vdM02xNOcqFlqUwJPLlmEtlCDXJ1OUzFT50uSRZ6IFsuFq2UVErCz4I6tq/K1SZFPTOtr/KBHBeksoGMGw==",
+    "AzureWebJobsStorage__blobEndpoint": "http://127.0.0.1:10000/devstoreaccount1",
+    "AzureWebJobsStorage__queueEndpoint": "http://127.0.0.1:10001/devstoreaccount1",
+    "AzureWebJobsStorage__tableEndpoint": "http://127.0.0.1:10002/devstoreaccount1"
+  },
+  "Host": {
+    "CORS": "*",
+    "CORSCredentials": false
+  }
+}
