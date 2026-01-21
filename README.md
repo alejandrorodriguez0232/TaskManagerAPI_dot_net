@@ -100,7 +100,7 @@ dir host.json
 ### Error: "Port already in use"
 ```bash
 # Cambia el puerto
-func start --port 7072
+func start --port 7071
 ```
 
 ## 📄 Licencia
